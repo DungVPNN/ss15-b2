@@ -1,0 +1,7 @@
+khi viết một câu lệnh @Query dạng UPDATE/DELETE, mặc định nó được coi là truy vấn chỉ đọc. Nếu không có annotation @Modifying,
+Spring sẽ không thực thi lệnh cập nhật mà chỉ parse câu JPQL. Vì vậy:
+
+Code biên dịch thành công, không báo lỗi.
+
+Nhưng khi chạy, không có bản ghi nào được cập nhật trong DB
+→ dẫn đến tình trạng hệ thống báo “Hủy thành công” nhưng dữ liệu vẫn giữ nguyên.
